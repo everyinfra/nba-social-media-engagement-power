@@ -1,0 +1,1058 @@
+{
+  "repo": "nba-social-media-engagement-power",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "nba_2017_player_wikipedia.parquet",
+      "rows": 162817,
+      "bytes": 388068,
+      "columns": [
+        {
+          "column": "column0",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "names",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pageviews",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "timestamps",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "wikipedia_handles",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "nba_2017_players_stats_combined.parquet",
+      "rows": 446,
+      "bytes": 37892,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Rk",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PLAYER",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "POSITION",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AGE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "eFG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FTA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "STL",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "BLK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TOV",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PF",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "POINTS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TEAM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MPG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "RPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "WINS_RPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PIE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PACE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "nba_2017_nba_players_with_salary.parquet",
+      "rows": 342,
+      "bytes": 32126,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Rk",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PLAYER",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "POSITION",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AGE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "eFG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FTA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "STL",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "BLK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TOV",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PF",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "POINTS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TEAM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MPG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "RPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "WINS_RPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PIE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PACE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "SALARY_MILLIONS",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "nba_2017_br.parquet",
+      "rows": 486,
+      "bytes": 29168,
+      "columns": [
+        {
+          "column": "Rk",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Player",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Pos",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Age",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Tm",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "G",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "eFG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FTA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "STL",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "BLK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TOV",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PF",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PS/G",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "nba_2017_players_with_salary_wiki_twitter.parquet",
+      "rows": 239,
+      "bytes": 27297,
+      "columns": [
+        {
+          "column": "column00",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Rk",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PLAYER",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "POSITION",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AGE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "3P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2PA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "2P%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "eFG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FTA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FT%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TRB",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "STL",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "BLK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TOV",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PF",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "POINTS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TEAM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MPG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "RPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "WINS_RPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PIE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PACE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "SALARY_MILLIONS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PAGEVIEWS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TWITTER_FAVORITE_COUNT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TWITTER_RETWEET_COUNT",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "nba_2017_pie.parquet",
+      "rows": 486,
+      "bytes": 26619,
+      "columns": [
+        {
+          "column": "PLAYER",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TEAM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AGE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "L",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MIN",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "OFFRTG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DEFRTG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "NETRTG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST/TO",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST RATIO",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "OREB%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DREB%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "REB%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TO RATIO",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "EFG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TS%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "USG%",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PACE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PIE",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "nba_2016_2017_100.parquet",
+      "rows": 100,
+      "bytes": 25523,
+      "columns": [
+        {
+          "column": "PLAYER_ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PLAYER_NAME",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TEAM_ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TEAM_ABBREVIATION",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AGE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "L",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MIN",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "OFF_RATING",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DEF_RATING",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "NET_RATING",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST_TO",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST_RATIO",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "OREB_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DREB_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "REB_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TM_TOV_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "EFG_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TS_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "USG_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PACE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PIE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGM_PG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA_PG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG_PCT",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GP_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "L_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "W_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MIN_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "OFF_RATING_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DEF_RATING_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "NET_RATING_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST_TO_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AST_RATIO_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "OREB_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DREB_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "REB_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TM_TOV_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "EFG_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TS_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "USG_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PACE_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PIE_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGM_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGM_PG_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FGA_PG_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "FG_PCT_RANK",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "CFID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "CFPARAMS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "WIKIPEDIA_HANDLE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TWITTER_HANDLE",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "SALARY_MILLIONS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "PTS",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ACTIVE_TWITTER_LAST_YEAR",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TWITTER_FOLLOWER_COUNT_MILLIONS",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "nba_2017_real_plus_minus.parquet",
+      "rows": 468,
+      "bytes": 12486,
+      "columns": [
+        {
+          "column": "NAME",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "TEAM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GP",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "MPG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ORPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "DRPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "RPM",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "WINS",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
